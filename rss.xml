@@ -23,7 +23,15 @@
 		<title>Absolute AppSec</title>
 	</image>
     <item>
-        <title>340 - Return of The Sick, OffSec Harnesses, Holistic Risk Management</title>
+        <title>Episode 341 - Autonomous Attack Harnesses, Cryptography Breaking Rumors</title>
+        <link>https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_341.mp3</link>
+        <enclosure url="https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_341.mp3" length="58187087" type="audio/x-mp3"/>
+        <pubDate>Tue, 01 Dec 2026 11:00:00 -0700</pubDate>
+        <description>In episode 341 of Absolute AppSec, the hosts examine the weaponization of the open-source AI penetration-testing framework "Artex" in the wild, following an FBI alert and reports of threat actors chaining vulnerabilities across unpatched, non-production environments. Testing demonstrates that Artex effectively discovers and exploits flaws using inexpensive open-weight models like DeepSeek and Qwen, lowering the barrier to entry for attackers. To defend against these automated attacks, the hosts emphasize prioritizing basic security hygiene, asset inventory, and defense-in-depth over complex scanning backlogs, while noting the release of version 2.0 of the Secure Pipeline Verification Standard (SPVS). They also evaluate a weekend rumor claiming Anthropic broke RSA-2048 encryption, clarifying that the research involved theoretical weaknesses in lattice cryptography requiring solar-system-scale computing power rather than an immediate threat to internet encryption. Additionally, the discussion covers academic findings showing that "abliterated" uncensored models offer no significant advantage over standard models for autonomous cyber agents. Finally, the hosts review GitHub's report showing an 8.5x surge in private vulnerability reporting (PVR) over an eight-month period, highlighting the growing triage backlog facing open-source maintainers. Sponsored by Guardsquare (guardsquare.com)</description>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Episode 340 - Return of The Sick, OffSec Harnesses, Holistic Risk Management</title>
         <link>https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_340.mp3</link>
         <enclosure url="https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_340.mp3" length="61747535" type="audio/x-mp3"/>
         <pubDate>Tue, 24 Nov 2026 11:00:00 -0700</pubDate>
