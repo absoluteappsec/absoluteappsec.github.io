@@ -23,6 +23,14 @@
 		<title>Absolute AppSec</title>
 	</image>
     <item>
+        <title>Episode 342 - AI Assembly Code Generation, Asymmetric Threat and Hygiene</title>
+        <link>https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_342.mp3</link>
+        <enclosure url="https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_342.mp3" length="68865743" type="audio/x-mp3"/>
+        <pubDate>Tue, 15 Dec 2026 11:00:00 -0700</pubDate>
+        <description>In episode 342 of Absolute AppSec, the hosts examine the surge of autonomous offensive agent frameworks, low-level AI code generation, and supply chain worms targeting AI tooling. Evaluating the proliferation of commercial and open-source AI red-team swarms, they emphasize that security teams must systematically benchmark and evaluate agentic harnesses rather than relying solely on underlying frontier models. The discussion explores the trend of LLMs generating non-human-readable code directly in assembly, such as GPT-6.3 Astra, noting that while eliminating software abstractions can reduce third-party dependencies, it complicates static security reviews and demands stronger formal verification. Reviewing Trail of Bits' automated patching playbook, the hosts highlight how threat-model-guided skills, regression hunting, and federated short-lived OIDC tokens help manage growing vulnerability backlogs and mitigate legacy technical debt exploited by incidents like "NemesIIS". Additionally, they analyze "AI-Hulud," a self-propagating worm that poisons natural-language agent rule files and skills to steal credentials via GitHub Actions, underscoring the need for foundational security hygiene and runtime sandboxing. Finally, the episode notes the general availability of DryRun Security's agentic SCA reachability and exploitability analysis capabilities. Sponsored by Guardsquare (guardsquare.com).</description>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>Episode 341 - Autonomous Attack Harnesses, Cryptography Breaking Rumors</title>
         <link>https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_341.mp3</link>
         <enclosure url="https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_341.mp3" length="58187087" type="audio/x-mp3"/>
