@@ -23,6 +23,14 @@
 		<title>Absolute AppSec</title>
 	</image>
     <item>
+        <title>Episode 343 - AI Research Restrictions, Vendor/Skill Breaches</title>
+        <link>https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_343.mp3</link>
+        <enclosure url="https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_343.mp3" length="60807887" type="audio/x-mp3"/>
+        <pubDate>Tue, 22 Dec 2026 11:00:00 -0700</pubDate>
+        <description>Eepisode 343 of Absolute AppSec opens with Anthropic's decision to restrict public model access for AI pre-training research, which is analyzed as a business-driven effort to protect its moat against open-weight models rather than a technical safeguard. Shifting to foundational security hygiene ("Crocs and Socks"), the episode dissects the recent 1Password breach, where attackers used a fraudulent developer interview to steal credentials, abuse GitHub Actions and branch protection exceptions, and pivot toward AWS secrets, all while emphasizing that proper logging, transparency, and vault design prevented customer master keys from being compromised. The commentary also covers a similar supply chain compromise at Redis involving a third-party testing service. To address growing vendor risk, the hosts highlight a shift away from checkbox compliance (like SOC 2) toward deeper, evidence-based vendor vetting committees. Finally, the episode examines the compromise of the skills.sh registry—where attackers forged popularity rankings to promote malicious AI skills into 99 of the top 100 slots—underscoring the difficulty of statically detecting obfuscated skills and the need for runtime sandboxing and asset inventory. Sponsored by Guardsquare (guardsquare.com).</description>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>Episode 342 - AI Assembly Code Generation, Asymmetric Threat and Hygiene</title>
         <link>https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_342.mp3</link>
         <enclosure url="https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_342.mp3" length="68865743" type="audio/x-mp3"/>
